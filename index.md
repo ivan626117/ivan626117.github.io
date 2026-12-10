@@ -2,7 +2,7 @@
 
 ## Projects
 
-- Project 1: Description
+- [Vex VR](vex-vr.md): Description
 
 - Project 2: Description
 
